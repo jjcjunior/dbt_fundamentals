@@ -1,0 +1,1 @@
+Training DbtFundamentals with SnowFlake
